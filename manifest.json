@@ -1,9 +1,9 @@
 {
-  "id": "mermaid-gui-editor",
-  "name": "Mermaid GUI Editor",
-  "version": "0.2.3",
+  "id": "mermaid-gui-editor-linuzzx",
+  "name": "Mermaid GUI Editor (linuzzx)",
+  "version": "0.2.3-linuzzx.1",
   "minAppVersion": "1.8.7",
-  "description": "Edit Mermaid diagrams — flowchart, kanban, quadrant, xychart, gantt, and more — in your notes with a GUI editor. Saves back as plain Mermaid text.",
+  "description": "Edit Mermaid diagrams — flowchart, kanban, quadrant, xychart, gantt, and more — in your notes with a GUI editor. Saves back as plain Mermaid text. Fork with UML objects and source auto-indent.",
   "author": "Noriyuki Okamoto",
   "isDesktopOnly": true
 }
